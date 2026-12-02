@@ -16417,5 +16417,209 @@
     "journal": "Chin Med J (Engl)",
     "date": "2026-12-01",
     "pushed": true
+  },
+  "43118932": {
+    "title": "Ultra-rare coding variants implicate 41 genes in educational attainment and broa",
+    "journal": "Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118931": {
+    "title": "A BRINP3-derived peptide suppresses food ingestion without taste aversion.",
+    "journal": "Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118979": {
+    "title": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the ",
+    "journal": "Lancet",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43117133": {
+    "title": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendati",
+    "journal": "JAMA",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43117132": {
+    "title": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommend",
+    "journal": "JAMA",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43117131": {
+    "title": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Youn",
+    "journal": "JAMA",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43119447": {
+    "title": "Accelerated continuous theta burst stimulation targeting left primary motor cort",
+    "journal": "BMJ",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43119434": {
+    "title": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
+    "journal": "BMJ",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120098": {
+    "title": "Strengthening cancer surveillance with health-insurance claim data in low- and m",
+    "journal": "Nat Med",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120055": {
+    "title": "Challenges posed by extrachromosomal DNA in cancer.",
+    "journal": "Nat Genet",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120054": {
+    "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite.",
+    "journal": "Nat Genet",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120044": {
+    "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting r",
+    "journal": "Nat Biomed Eng",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120043": {
+    "title": "A validated digital prostate model for clinical decision support.",
+    "journal": "Nat Biomed Eng",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120042": {
+    "title": "Exploring the dark proteome: from microprotein identification to function.",
+    "journal": "Nat Cell Biol",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120041": {
+    "title": "FADDosome blocks lymphoproliferative disorder in mice lacking CASP8-mediated apo",
+    "journal": "Nat Cell Biol",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120071": {
+    "title": "How causal perspectives can inform neuroscience data analysis.",
+    "journal": "Nat Neurosci",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120070": {
+    "title": "Neuronal selection.",
+    "journal": "Nat Neurosci",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120069": {
+    "title": "Environment and brain health.",
+    "journal": "Nat Neurosci",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120068": {
+    "title": "Crossing the border.",
+    "journal": "Nat Neurosci",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120067": {
+    "title": "Words in the wild.",
+    "journal": "Nat Neurosci",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118920": {
+    "title": "Depletion of an immature cord blood NK subset reverses trogocytosis-driven CAR N",
+    "journal": "Cancer Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118919": {
+    "title": "Pervasive ERBB2 amplification and immune exclusion characterize esophageal adeno",
+    "journal": "Cancer Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118929": {
+    "title": "Retroelement-specific tissue-resident CD8+ T cells control skin repair and predi",
+    "journal": "Immunity",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118933": {
+    "title": "Orchestrated multi-omic remodeling underlies brain aging.",
+    "journal": "Neuron",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118934": {
+    "title": "Thermodynamically guided scalable cryopreservation enables functional transplant",
+    "journal": "Cell Stem Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118937": {
+    "title": "Live imaging of cytosol-accessible dsRNA illuminates the dynamics of dsRNA forma",
+    "journal": "Mol Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118936": {
+    "title": "Fine architecture and mechanism of PIC assembly at natural genomic promoters.",
+    "journal": "Mol Cell",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118903": {
+    "title": "Digital metabolism: A mechanism- and data-integrated framework for predictive an",
+    "journal": "Cell Metab",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118902": {
+    "title": "Breastmilk as a messenger of maternal mental health.",
+    "journal": "Cell Metab",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43118901": {
+    "title": "AI guides metabolite discovery; evidence defines it.",
+    "journal": "Cell Metab",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43117744": {
+    "title": "Pericardial Adipose Tissue Drives Cardiac Remodeling in Obesity Through Lipolysi",
+    "journal": "Circulation",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43117741": {
+    "title": "Trial Eligibility Associates With Survival but Not Other Treatment Responses in ",
+    "journal": "Circulation",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43119711": {
+    "title": "Inhibition of AURKB enhances duplication prime editing.",
+    "journal": "Genome Res",
+    "date": "2026-12-03",
+    "pushed": true
+  },
+  "43120218": {
+    "title": "Pro-tumorigenic niche in lung cancer is centered on transitional progenitor-like",
+    "journal": "Sci China Life Sci",
+    "date": "2026-12-03",
+    "pushed": true
   }
 }
